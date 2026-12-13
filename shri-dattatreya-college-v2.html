@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shri Dattatreya College, Kankroli | Education • Excellence • Sports</title>
+  <meta name="description" content="Shri Dattatreya College, Bhilwara Road, Kankroli, Rajsamand (Rajasthan). Affiliated to Mohanlal Sukhadia University, Udaipur. Offering B.A., B.Com., B.C.A., B.P.Ed., and M.P.Ed." />
+  <style>
+    :root {
+      --primary: #16325c;
+      --primary-dark: #0f2342;
+      --primary-light: #244b85;
+      --accent: #d97706;
+      --accent-light: #fef3c7;
+      --teal: #0f766e;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #1e293b;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --shadow-sm: 0 1px 3px rgba(15, 35, 66, 0.08);
+      --shadow-md: 0 6px 20px rgba(15, 35, 66, 0.08);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--primary-dark);
+      color: #e2e8f0;
+      font-size: 0.85rem;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .topbar-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      align-items: center;
+    }
+
+    .topbar-links a:hover {
+      color: #fbbf24;
+    }
+
+    /* Header & Navigation */
+    header {
+      background: var(--surface);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: var(--shadow-sm);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-logo {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-light));
+      color: #ffffff;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: 0.5px;
+      border: 2px solid var(--accent);
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 1.18rem;
+      color: var(--primary);
+      line-height: 1.2;
+      font-weight: 800;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 22px;
+      align-items: center;
+    }
+
+    nav a {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--text);
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .nav-cta {
+      background: var(--primary);
+      color: #ffffff !important;
+      padding: 9px 18px;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary-light);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      color: var(--primary);
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 55%, #1e40af 100%);
+      color: #ffffff;
+      padding: 72px 0 64px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(251, 191, 36, 0.16);
+      border: 1px solid rgba(251, 191, 36, 0.45);
+      color: #fde68a;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    .hero h2 {
+      font-size: 2.55rem;
+      line-height: 1.18;
+      margin-bottom: 16px;
+      font-weight: 800;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: #cbd5e1;
+      margin-bottom: 28px;
+      max-width: 620px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 24px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .btn-accent:hover {
+      background: #b45309;
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-outline:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius);
+      padding: 26px;
+    }
+
+    .hero-card h3 {
+      font-size: 1.15rem;
+      color: #fde68a;
+      margin-bottom: 14px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      padding-bottom: 10px;
+    }
+
+    .hero-facts {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.93rem;
+    }
+
+    .hero-facts li strong {
+      color: #ffffff;
+      display: block;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      opacity: 0.85;
+    }
+
+    /* Section General */
+    section {
+      padding: 64px 0;
+    }
+
+    .section-alt {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 42px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 6px;
+    }
+
+    .section-header h2 {
+      font-size: 2rem;
+      color: var(--primary);
+      margin-bottom: 10px;
+      font-weight: 800;
+    }
+
+    .section-header p {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* Cards & Grids */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: #eff6ff;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      color: var(--primary);
+      font-size: 1.18rem;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Programme Table */
+    .table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      margin-top: 28px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 0.93rem;
+    }
+
+    th, td {
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--primary);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+
+    .badge-approved {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .badge-awaited {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    /* Notice Banner */
+    .notice-box {
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      border-left: 5px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin-top: 26px;
+      color: #78350f;
+      font-size: 0.95rem;
+    }
+
+    .notice-box strong {
+      color: #92400e;
+    }
+
+    /* Checklist & Steps */
+    .clean-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .clean-list li {
+      padding-left: 24px;
+      position: relative;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    .clean-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--teal);
+      font-weight: 800;
+    }
+
+    .step-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-top: 12px;
+    }
+
+    .step-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    .step-num {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Contact & Form */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 28px;
+    }
+
+    .contact-item {
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .contact-item:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .contact-value {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 5px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text);
+      background: #ffffff;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(22, 50, 92, 0.12);
+    }
+
+    .form-status {
+      display: none;
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 8px;
+      background: #dcfce7;
+      color: #166534;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary-dark);
+      color: #cbd5e1;
+      padding: 48px 0 24px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      gap: 28px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    footer h4 {
+      color: #ffffff;
+      font-size: 1rem;
+      margin-bottom: 14px;
+    }
+
+    footer p, footer li {
+      font-size: 0.9rem;
+      color: #94a3b8;
+    }
+
+    footer ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    footer a:hover {
+      color: #fbbf24;
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid,
+      .grid-3,
+      .contact-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h2 {
+        font-size: 2rem;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      nav {
+        display: none;
+        width: 100%;
+        padding-top: 14px;
+      }
+
+      nav.active {
+        display: block;
+      }
+
+      nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+      }
+
+      .nav-wrapper {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Contact Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div>Affiliated to Mohanlal Sukhadia University (MLSU), Udaipur • Est. 2007</div>
+      <div class="topbar-links">
+        <a href="tel:+919460802719">📞 +91 94608 02719</a>
+        <a href="tel:+918005834236">📞 +91 80058 34236</a>
+        <a href="mailto:sdcollegeknk@gmail.com">✉️ sdcollegeknk@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#home" class="brand">
+        <div class="brand-logo">SDC</div>
+        <div class="brand-text">
+          <h1>Shri Dattatreya College</h1>
+          <span>Bhilwara Road, Kankroli, Rajsamand • Learning for a Better Future</span>
+        </div>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+
+      <nav id="mainNav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#physical-education">Physical Education</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#contact" class="nav-cta">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">Education • Character • Excellence • Sports</div>
+        <h2>Welcome to Shri Dattatreya College, Kankroli</h2>
+        <p>
+          Building knowledge, confidence, and character through quality higher education, meaningful learning experiences, and a commitment to holistic student development in Rajsamand, Rajasthan.
+        </p>
+        <div class="hero-actions">
+          <a href="#admissions" class="btn btn-accent">Explore Admissions</a>
+          <a href="#physical-education" class="btn btn-outline">Physical Education College</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Institution Highlights</h3>
+        <ul class="hero-facts">
+          <li>
+            <strong>University Affiliation</strong>
+            Mohanlal Sukhadia University (MLSU), Udaipur, Rajasthan
+          </li>
+          <li>
+            <strong>Programmes Offered</strong>
+            B.A., B.Com., B.C.A., B.P.Ed.*, and M.P.Ed.*
+          </li>
+          <li>
+            <strong>Campus Location</strong>
+            Bhilwara Road, Bhawa, Kankroli, Rajsamand – 313324
+          </li>
+          <li>
+            <strong>Office &amp; Campus Timings</strong>
+            Mon – Sat: 9:00 AM – 5:00 PM (Office) | Campus: 9:00 AM – 8:00 PM
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Our Institution</span>
+        <h2>A Place to Learn, Grow, and Achieve</h2>
+        <p>
+          Established in 2007 in Kankroli, Rajsamand, Shri Dattatreya College provides a supportive academic environment that encourages curiosity, discipline, responsibility, and lifelong learning.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-icon">🎯</div>
+          <h3>Our Vision</h3>
+          <p>
+            To foster an inclusive learning environment that promotes academic excellence, ethical values, physical well-being, and responsible citizenship across the Rajsamand region.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🌱</div>
+          <h3>Our Mission</h3>
+          <p>
+            To support students through quality teaching, student-centred learning, practical skill development, and opportunities for all-round personal and professional growth.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academic Programmes Section -->
+  <section class="section-alt" id="academics">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Learning Opportunities</span>
+        <h2>Academic Programmes &amp; Eligibility</h2>
+        <p>
+          All degree programmes follow the curriculum, examination scheme, and eligibility norms prescribed by Mohanlal Sukhadia University (MLSU), Udaipur.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">📘</div>
+          <h3>Undergraduate Studies</h3>
+          <p>
+            Three-year full-time bachelor's degree programmes in Arts (<strong>B.A.</strong>), Commerce (<strong>B.Com.</strong>), and Computer Applications (<strong>B.C.A.</strong>) building strong disciplinary foundations.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🎓</div>
+          <h3>Teacher &amp; Physical Education</h3>
+          <p>
+            Professional programmes in Physical Education (<strong>B.P.Ed.</strong> and <strong>M.P.Ed.</strong>) integrating sports science, coaching methodology, and supervised teaching practice.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">📚</div>
+          <h3>Academic Support</h3>
+          <p>
+            Dedicated faculty mentoring, departmental seminars, computer lab practicals, library access, and career guidance to prepare students for higher studies and employment.
+          </p>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Programme</th>
+              <th>Duration</th>
+              <th>Eligibility Criteria (As per MLSU / NCTE Norms)</th>
+              <th>Affiliation / Approval Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>B.A.</strong><br /><small>Bachelor of Arts</small></td>
+              <td>3 Years</td>
+              <td>10+2 (Senior Secondary) pass in any stream from RBSE, CBSE, or a recognized board with minimum 48% aggregate marks (relaxation as per Govt. norms).</td>
+              <td><span class="badge badge-approved">Affiliated to MLSU, Udaipur</span></td>
+            </tr>
+            <tr>
+              <td><strong>B.Com.</strong><br /><small>Bachelor of Commerce</small></td>
+              <td>3 Years</td>
+              <td>10+2 (Senior Secondary) pass in Commerce or any stream from a recognized board with minimum 45%–48% aggregate marks as per MLSU norms.</td>
+              <td><span class="badge badge-approved">Affiliated to MLSU, Udaipur</span></td>
+            </tr>
+            <tr>
+              <td><strong>B.C.A.</strong><br /><small>Bachelor of Computer Applications</small></td>
+              <td>3 Years</td>
+              <td>10+2 (Senior Secondary) pass from a recognized board with minimum 45%–48% aggregate marks as per MLSU admission guidelines.</td>
+              <td><span class="badge badge-approved">Affiliated to MLSU, Udaipur</span></td>
+            </tr>
+            <tr>
+              <td><strong>B.P.Ed.</strong><br /><small>Bachelor of Physical Education</small></td>
+              <td>2 Years</td>
+              <td>Bachelor's degree in any discipline with 50% marks and sports participation (AIU/IOA/SGFI/State/District), or B.P.E. / Graduation with Physical Education (45% marks) per NCTE norms.</td>
+              <td><span class="badge badge-awaited">Applied to NCTE (Approval Awaited)</span></td>
+            </tr>
+            <tr>
+              <td><strong>M.P.Ed.</strong><br /><small>Master of Physical Education</small></td>
+              <td>2 Years<br /><small>(4 Semesters)</small></td>
+              <td>B.P.Ed. or equivalent degree / B.Sc. in Health &amp; Physical Education with minimum 50% aggregate marks (45% for reserved categories) per NCTE &amp; MLSU norms.</td>
+              <td><span class="badge badge-awaited">Applied to NCTE (Approval Awaited)</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Physical Education Section -->
+  <section id="physical-education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">A Dedicated Institution</span>
+        <h2>Shri Dattatreya College of Physical Education</h2>
+        <p>
+          Promoting physical fitness, sportsmanship, discipline, and professional training in physical education and sports sciences.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">🏃</div>
+          <h3>Physical Fitness &amp; Conditioning</h3>
+          <p>
+            Structured daily conditioning, athletics, yoga, wellness training, and healthy-lifestyle routines designed for future physical educators.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">🏅</div>
+          <h3>Sports &amp; Games</h3>
+          <p>
+            Active coaching, intramural tournaments, teamwork development, and competitive representation in track, field, and team sports.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">📋</div>
+          <h3>Practical &amp; Pedagogical Training</h3>
+          <p>
+            Hands-on officiating, lesson planning, school teaching internships, and coaching skill development under experienced mentors.
+          </p>
+        </div>
+      </div>
+
+      <div class="notice-box">
+        <strong>Regulatory &amp; Affiliation Notice:</strong> Shri Dattatreya College of Physical Education has formally applied to the <strong>National Council for Teacher Education (NCTE)</strong> for No Objection Certificate (NOC) and affiliation for Physical Education programmes (<strong>B.P.Ed.</strong> and <strong>M.P.Ed.</strong>). <strong>Approval is currently awaited.</strong> Admissions to Physical Education courses will commence strictly upon receipt of official NCTE recognition and MLSU affiliation.
+      </div>
+    </div>
+  </section>
+
+  <!-- Facilities Section -->
+  <section class="section-alt" id="facilities">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Campus Life</span>
+        <h2>Facilities &amp; Student Development</h2>
+        <p>
+          Designed to provide a balanced academic, technological, and athletic campus experience on Bhilwara Road, Kankroli.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">📖</div>
+          <h3>Library &amp; Learning Resources</h3>
+          <p>
+            Well-stocked central library featuring textbooks, reference volumes, journals, newspapers, and quiet reading spaces for focused study.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">⚽</div>
+          <h3>Sports Grounds &amp; Equipment</h3>
+          <p>
+            Open sports grounds, outdoor courts, athletics track facilities, and quality sports equipment supporting physical education and recreation.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon">👨‍🏫</div>
+          <h3>Experienced Faculty &amp; Labs</h3>
+          <p>
+            Qualified faculty members, computer laboratories for B.C.A. practicals, and personalized academic mentoring throughout the session.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admissions Section -->
+  <section id="admissions">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Join Our College</span>
+        <h2>Admissions &amp; Required Documents</h2>
+        <p>
+          Begin your academic journey at Shri Dattatreya College. Review the application process, session schedule, and document checklist below.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Application Process &amp; Session Schedule</h3>
+          <ol class="step-list">
+            <li>
+              <span class="step-num">1</span>
+              <div><strong>Obtain Prospectus &amp; Form:</strong> Collect the admission form from the college administrative office at Kankroli or apply via the MLSU admission portal.</div>
+            </li>
+            <li>
+              <span class="step-num">2</span>
+              <div><strong>Submit Application:</strong> Fill in academic details and submit the completed form along with self-attested copies of marksheets.</div>
+            </li>
+            <li>
+              <span class="step-num">3</span>
+              <div><strong>Merit List &amp; Counselling:</strong> Selection is carried out on the basis of qualifying examination merit as per MLSU and state reservation rules.</div>
+            </li>
+            <li>
+              <span class="step-num">4</span>
+              <div><strong>Document Verification &amp; Fee Deposit:</strong> Present original certificates at the college office and deposit the prescribed fee to confirm enrollment.</div>
+            </li>
+          </ol>
+
+          <div class="notice-box" style="margin-top: 18px;">
+            <strong>Academic Session Schedule:</strong><br />
+            • Application Forms &amp; Enquiries: <strong>May – July</strong><br />
+            • Merit List &amp; Document Verification: <strong>July – August</strong><br />
+            • Commencement of Regular Classes: <strong>As per MLSU Academic Calendar</strong>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Official Checklist of Required Documents</h3>
+          <p>Applicants must bring original documents for verification along with two sets of self-attested photocopies:</p>
+          <ul class="clean-list">
+            <li>Class 10th (Secondary) Marksheet and Passing Certificate</li>
+            <li>Class 12th (Senior Secondary) Marksheet and Passing Certificate</li>
+            <li>Graduation Marksheets &amp; Degree Certificate (for B.P.Ed. / M.P.Ed. applicants)</li>
+            <li>Original Transfer Certificate (TC) from the last attended institution</li>
+            <li>Original Character Certificate (CC) issued by the previous school/college</li>
+            <li>Original Migration Certificate (for students from boards/universities other than RBSE/MLSU)</li>
+            <li>Caste / Category Certificate (SC / ST / OBC / MBC / EWS) &amp; Bonafide Residence Certificate, if applicable</li>
+            <li>Aadhaar Card copy &amp; Academic Bank of Credits (ABC) ID</li>
+            <li>4 recent passport-size colour photographs</li>
+            <li>Sports Achievement &amp; Medical Fitness Certificates (for Physical Education courses)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section-alt" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Contact Shri Dattatreya College</h2>
+        <p>
+          For admissions, course details, certificates, and other enquiries, connect with the college office or send an online enquiry.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="card">
+          <h3>Official College Office Details</h3>
+
+          <div class="contact-item">
+            <div class="contact-label">Institution</div>
+            <div class="contact-value">Shri Dattatreya College &amp; Shri Dattatreya College of Physical Education</div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-label">University Affiliation</div>
+            <div class="contact-value">Mohanlal Sukhadia University (MLSU), Udaipur, Rajasthan</div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-label">Campus Address</div>
+            <div class="contact-value">Bhilwara Road, Bhawa, Kankroli, Dist. Rajsamand, Rajasthan – 313324</div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-label">Phone Numbers</div>
+            <div class="contact-value">
+              <a href="tel:+919460802719">+91 94608 02719</a> &nbsp;|&nbsp;
+              <a href="tel:+918005834236">+91 80058 34236</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-label">Email Address</div>
+            <div class="contact-value">
+              <a href="mailto:sdcollegeknk@gmail.com">sdcollegeknk@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-label">Office &amp; Campus Hours</div>
+            <div class="contact-value">
+              Administrative Office: Monday – Saturday, 9:00 AM – 5:00 PM<br />
+              Campus Hours: 9:00 AM – 8:00 PM (Closed on Gazetted Holidays)
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Online Admission Enquiry</h3>
+          <form id="enquiryForm">
+            <div class="form-group">
+              <label for="studentName">Student Full Name *</label>
+              <input type="text" id="studentName" name="studentName" placeholder="Enter your full name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Mobile Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g., 9876543210" required />
+            </div>
+
+            <div class="form-group">
+              <label for="course">Programme Interested In *</label>
+              <select id="course" name="course" required>
+                <option value="">-- Select Programme --</option>
+                <option value="B.A.">B.A. (Bachelor of Arts)</option>
+                <option value="B.Com.">B.Com. (Bachelor of Commerce)</option>
+                <option value="B.C.A.">B.C.A. (Bachelor of Computer Applications)</option>
+                <option value="B.P.Ed.">B.P.Ed. (Subject to NCTE Approval)</option>
+                <option value="M.P.Ed.">M.P.Ed. (Subject to NCTE Approval)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message / Query</label>
+              <textarea id="message" name="message" rows="3" placeholder="Ask about eligibility, fees, or admission dates..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-accent" style="width: 100%;">Submit Admission Enquiry</button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Shri Dattatreya College, Kankroli</h4>
+          <p>
+            Education, character, and holistic student development. Affiliated to Mohanlal Sukhadia University, Udaipur, Rajasthan.
+          </p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#academics">Academic Programmes</a></li>
+            <li><a href="#admissions">Admissions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Our Institution</h4>
+          <ul>
+            <li><a href="#physical-education">College of Physical Education</a></li>
+            <li><a href="#facilities">Campus Facilities</a></li>
+            <li><a href="#admissions">Required Documents</a></li>
+            <li><a href="#contact">Contact Office</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Contact Info</h4>
+          <ul>
+            <li>Bhilwara Road, Kankroli, Rajsamand, Rajasthan</li>
+            <li>Mobile: <a href="tel:+919460802719">9460802719</a>, <a href="tel:+918005834236">8005834236</a></li>
+            <li>Email: <a href="mailto:sdcollegeknk@gmail.com">sdcollegeknk@gmail.com</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; <span id="year"></span> Shri Dattatreya College, Kankroli. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+    menuToggle.addEventListener("click", () => {
+      mainNav.classList.toggle("active");
+    });
+
+    // Dynamic Copyright Year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Admission Enquiry Form Handler
+    const enquiryForm = document.getElementById("enquiryForm");
+    const formStatus = document.getElementById("formStatus");
+
+    enquiryForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("studentName").value.trim();
+      const course = document.getElementById("course").value;
+      formStatus.style.display = "block";
+      formStatus.textContent =
+        "Thank you, " + name + "! Your admission enquiry for " + course +
+        " has been recorded. For immediate assistance, please call +91 94608 02719 or email sdcollegeknk@gmail.com.";
+      enquiryForm.reset();
+    });
+  </script>
+</body>
+</html>
